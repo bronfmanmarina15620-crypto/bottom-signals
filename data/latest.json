@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:46:00Z",
+ "generated_at": "2026-12-02T04:54:58Z",
  "market_time": "2026-12-01T22:15:59Z",
  "score": 2.8,
  "score_max": 10,
@@ -32,7 +32,7 @@
    "points": 0.3157,
    "as_of": "2026-12-01T21:15:01Z",
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.3157,
@@ -57,7 +57,7 @@
    "as_of": "2026-12-01T21:15:01Z",
    "vix3m": 20.78,
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.4233,
@@ -80,7 +80,7 @@
    "points": 0.375,
    "as_of": "2026-12-01T23:59:49Z",
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.375,
@@ -105,7 +105,7 @@
    "date_only": true,
    "note": "מחושב לפי סגירת 1.12 · 315 מתוך 502 מניות",
    "status": "computed",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0,
@@ -128,7 +128,7 @@
    "points": 0.28,
    "as_of": "2026-12-01T21:14:59Z",
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.28,
@@ -163,7 +163,7 @@
     "sum199_last": 1465090.9727
    },
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "bar_p": 0.265,
    "bar_h": 0.5,
    "color": "gray"
@@ -194,7 +194,7 @@
     "sum199_last": 1465090.9727
    },
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "bar_p": 0,
    "bar_h": 0.4167,
    "color": "gray"
@@ -219,7 +219,7 @@
    "note": "שוורים 37.1% · פער −8.3%",
    "as_of": "2026-11-27T15:30:45Z",
    "status": "live",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "bar_p": 0.616,
    "bar_h": 0.6,
    "color": "green"
@@ -229,11 +229,11 @@
   {
    "id": "y10",
    "label": "תשואת 10 שנים",
-   "value": 5.066,
+   "value": 5.068,
    "display": "5.07%",
-   "change": 0.24,
-   "as_of": "2026-12-02T03:44:02Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "change": 0.28,
+   "as_of": "2026-12-02T04:54:51Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.25,
@@ -242,11 +242,11 @@
   {
    "id": "y30",
    "label": "תשואת 30 שנים",
-   "value": 5.421,
+   "value": 5.425,
    "display": "5.42%",
-   "change": 0.13,
-   "as_of": "2026-12-02T03:44:01Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "change": 0.2,
+   "as_of": "2026-12-02T04:54:57Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.5,
@@ -257,22 +257,22 @@
   {
    "id": "brent",
    "label": "נפט ברנט",
-   "value": 95.0,
-   "display": "$95.00",
-   "change": 0.22,
-   "as_of": "2026-12-02T03:36:00Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "value": 95.1,
+   "display": "$95.10",
+   "change": 0.33,
+   "as_of": "2026-12-02T04:44:55Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
    "source": "CNBC"
   },
   {
    "id": "dxy",
    "label": "דולר DXY",
-   "value": 104.739,
-   "display": "104.74",
-   "change": 0.02,
-   "as_of": "2026-12-02T03:46:00Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "value": 104.668,
+   "display": "104.67",
+   "change": -0.05,
+   "as_of": "2026-12-02T04:54:58Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -283,7 +283,7 @@
    "display": "27,524",
    "change": 1.69,
    "as_of": "2026-12-01T22:15:59Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -293,13 +293,15 @@
    "value": 670.01,
    "display": "$670.01",
    "change": 1.8,
-   "as_of": "2026-12-01T21:15:00Z",
-   "fetched_at": "2026-12-02T03:46:00Z",
+   "as_of": "2026-12-01T21:00:01Z",
+   "fetched_at": "2026-12-02T04:54:58Z",
    "status": "live",
-   "source": "CNBC"
+   "source": "Yahoo"
   }
  ],
  "full_buy_threshold": 5.5,
  "full_buy_threshold_note": null,
- "log": []
+ "log": [
+  "[qqq] CNBC failed -> Yahoo: ValueError(\"could not convert string to float: 'UNCH'\")"
+ ]
 }
