@@ -9,8 +9,8 @@
   "label": "דצמבר (עד כה)"
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
- "live_as_of": "2026-12-09T21:00:00Z",
- "generated_at": "2026-12-10T13:55:35Z",
+ "live_as_of": "2026-12-09T22:15:59Z",
+ "generated_at": "2026-12-10T14:25:43Z",
  "rows": [
   {
    "id": "NDX",
@@ -54,9 +54,9 @@
    ],
    "ytd": 6.3469,
    "month": -0.7869,
-   "live_px": 26852.439,
-   "live_as_of": "2026-12-09T21:00:00Z",
-   "live_src": "CNBC"
+   "live_px": 26852.4395,
+   "live_as_of": "2026-12-09T22:15:59Z",
+   "live_src": "Yahoo"
   },
   {
    "id": "SPX",
@@ -100,9 +100,9 @@
    ],
    "ytd": 6.0269,
    "month": -1.1799,
-   "live_px": 7258.07,
-   "live_as_of": "2026-12-09T21:00:00Z",
-   "live_src": "CNBC"
+   "live_px": 7258.0698,
+   "live_as_of": "2026-12-09T21:52:42Z",
+   "live_src": "Yahoo"
   },
   {
    "id": "INDU",
@@ -145,10 +145,10 @@
     ]
    ],
    "ytd": 5.5591,
-   "month": -0.1743,
-   "live_px": 50735.17,
-   "live_as_of": "2026-12-09T21:00:00Z",
-   "live_src": "CNBC"
+   "month": -0.1742,
+   "live_px": 50735.1719,
+   "live_as_of": "2026-12-09T21:52:59Z",
+   "live_src": "Yahoo"
   },
   {
    "id": "RSP",
@@ -194,7 +194,7 @@
    "month": 0.2572,
    "live_px": 218.26,
    "live_as_of": "2026-12-09T21:00:00Z",
-   "live_src": "CNBC"
+   "live_src": "Yahoo"
   },
   {
    "id": "IWM",
@@ -240,7 +240,7 @@
    "month": -0.424,
    "live_px": 272.44,
    "live_as_of": "2026-12-09T21:00:00Z",
-   "live_src": "CNBC"
+   "live_src": "Yahoo"
   }
  ]
 }
