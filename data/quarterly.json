@@ -10,7 +10,7 @@
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
  "live_as_of": "2026-12-11T22:15:59Z",
- "generated_at": "2026-12-11T22:53:05Z",
+ "generated_at": "2026-12-11T23:55:11Z",
  "rows": [
   {
    "id": "NDX",
