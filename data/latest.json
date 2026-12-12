@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:50:35Z",
+ "generated_at": "2026-12-12T03:51:46Z",
  "market_time": "2026-12-11T22:15:59Z",
  "score": 5.4,
  "score_max": 10,
@@ -32,7 +32,7 @@
    "points": 0.4891,
    "as_of": "2026-12-11T21:15:01Z",
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.4891,
@@ -57,7 +57,7 @@
    "as_of": "2026-12-11T21:15:01Z",
    "vix3m": 24.22,
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.5333,
@@ -80,7 +80,7 @@
    "points": 0.6375,
    "as_of": "2026-12-11T23:59:50Z",
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "step": 0.5,
    "scoring": "graded",
    "bar_p": 0.6375,
@@ -105,7 +105,7 @@
    "date_only": true,
    "note": "מחושב לפי סגירת 11.12 · 203 מתוך 503 מניות",
    "status": "computed",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.2133,
@@ -128,7 +128,7 @@
    "points": 0.815,
    "as_of": "2026-12-11T21:35:04Z",
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "step": 0.5,
    "scoring": "graded",
    "bar_p": 0.815,
@@ -163,7 +163,7 @@
     "sum199_last": 1467931.3125
    },
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "bar_p": 0.4815,
    "bar_h": 0.5,
    "color": "gray"
@@ -194,7 +194,7 @@
     "sum199_last": 1467931.3125
    },
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "bar_p": 0.3483,
    "bar_h": 0.4167,
    "color": "gray"
@@ -219,7 +219,7 @@
    "note": "שוורים 41.5% · פער +5.7%",
    "as_of": "2026-12-11T15:30:43Z",
    "status": "live",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "bar_p": 0.232,
    "bar_h": 0.6,
    "color": "gray"
@@ -233,7 +233,7 @@
    "display": "4.89%",
    "change": -0.69,
    "as_of": "2026-12-11T22:05:00Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.25,
@@ -246,7 +246,7 @@
    "display": "5.28%",
    "change": -0.45,
    "as_of": "2026-12-11T22:05:00Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.5,
@@ -261,7 +261,7 @@
    "display": "$82.74",
    "change": -8.25,
    "as_of": "2026-12-11T21:59:33Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "Yahoo"
   },
@@ -272,7 +272,7 @@
    "display": "105.49",
    "change": -0.17,
    "as_of": "2026-12-11T21:59:59Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -283,7 +283,7 @@
    "display": "26,313",
    "change": 1.28,
    "as_of": "2026-12-11T22:15:59Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -294,7 +294,7 @@
    "display": "$640.57",
    "change": 1.26,
    "as_of": "2026-12-11T21:15:00Z",
-   "fetched_at": "2026-12-12T02:50:35Z",
+   "fetched_at": "2026-12-12T03:51:46Z",
    "status": "live",
    "source": "CNBC"
   }
