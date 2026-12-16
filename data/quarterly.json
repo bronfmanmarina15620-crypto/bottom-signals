@@ -9,8 +9,8 @@
   "label": "דצמבר (עד כה)"
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
- "live_as_of": "2026-12-15T22:15:59Z",
- "generated_at": "2026-12-16T04:53:13Z",
+ "live_as_of": "2026-12-15T21:00:00Z",
+ "generated_at": "2026-12-16T05:51:39Z",
  "rows": [
   {
    "id": "NDX",
@@ -55,7 +55,7 @@
    "ytd": 1.8956,
    "month": -4.9397,
    "live_px": 25728.479,
-   "live_as_of": "2026-12-15T22:15:59Z",
+   "live_as_of": "2026-12-15T21:00:00Z",
    "live_src": "CNBC"
   },
   {
@@ -101,7 +101,7 @@
    "ytd": 0.7006,
    "month": -6.1441,
    "live_px": 6893.46,
-   "live_as_of": "2026-12-15T21:34:59Z",
+   "live_as_of": "2026-12-15T21:00:00Z",
    "live_src": "CNBC"
   },
   {
@@ -147,7 +147,7 @@
    "ytd": -0.7277,
    "month": -6.1196,
    "live_px": 47713.51,
-   "live_as_of": "2026-12-15T21:35:06Z",
+   "live_as_of": "2026-12-15T21:00:00Z",
    "live_src": "CNBC"
   },
   {
