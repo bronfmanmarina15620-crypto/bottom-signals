@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:54:29Z",
+ "generated_at": "2026-12-19T00:43:11Z",
  "market_time": "2026-12-18T22:15:59Z",
  "score": 2.8,
  "score_max": 10,
@@ -32,7 +32,7 @@
    "points": 0.2343,
    "as_of": "2026-12-18T21:15:01Z",
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.2343,
@@ -57,7 +57,7 @@
    "as_of": "2026-12-18T21:15:01Z",
    "vix3m": 20.29,
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.19,
@@ -78,9 +78,9 @@
    "value": 40.4,
    "display": "40.4",
    "points": 0.24,
-   "as_of": "2026-12-18T23:36:44Z",
+   "as_of": "2026-12-18T23:59:51Z",
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.24,
@@ -105,7 +105,7 @@
    "date_only": true,
    "note": "מחושב לפי סגירת 18.12 · 210 מתוך 503 מניות",
    "status": "computed",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.1844,
@@ -128,7 +128,7 @@
    "points": 0.54,
    "as_of": "2026-12-18T22:01:00Z",
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "step": 0,
    "scoring": "graded",
    "bar_p": 0.54,
@@ -163,7 +163,7 @@
     "sum199_last": 1469142.8828
    },
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "bar_p": 0.331,
    "bar_h": 0.5,
    "color": "gray"
@@ -194,7 +194,7 @@
     "sum199_last": 1469142.8828
    },
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "bar_p": 0.0883,
    "bar_h": 0.4167,
    "color": "gray"
@@ -219,7 +219,7 @@
    "note": "שוורים 39.2% · פער −1.0%",
    "as_of": "2026-12-18T15:30:55Z",
    "status": "live",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "bar_p": 0.408,
    "bar_h": 0.6,
    "color": "gray"
@@ -233,7 +233,7 @@
    "display": "4.99%",
    "change": 0.28,
    "as_of": "2026-12-18T22:05:00Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.25,
@@ -246,7 +246,7 @@
    "display": "5.38%",
    "change": 0.21,
    "as_of": "2026-12-18T22:05:00Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
    "source": "CNBC",
    "line": 5.5,
@@ -257,13 +257,13 @@
   {
    "id": "brent",
    "label": "נפט ברנט",
-   "value": 90.6,
-   "display": "$90.60",
-   "change": 1.05,
-   "as_of": "2026-12-18T23:00:00Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "value": 88.23,
+   "display": "$88.23",
+   "change": -1.59,
+   "as_of": "2026-12-18T21:59:30Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
-   "source": "CNBC"
+   "source": "Yahoo"
   },
   {
    "id": "dxy",
@@ -272,7 +272,7 @@
    "display": "106.44",
    "change": 0.37,
    "as_of": "2026-12-18T21:59:58Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -283,7 +283,7 @@
    "display": "27,827",
    "change": 1.53,
    "as_of": "2026-12-18T22:15:59Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
    "source": "CNBC"
   },
@@ -294,12 +294,14 @@
    "display": "$677.90",
    "change": 1.57,
    "as_of": "2026-12-18T21:15:00Z",
-   "fetched_at": "2026-12-18T23:54:29Z",
+   "fetched_at": "2026-12-19T00:43:11Z",
    "status": "live",
    "source": "CNBC"
   }
  ],
  "full_buy_threshold": 5.5,
  "full_buy_threshold_note": null,
- "log": []
+ "log": [
+  "[brent] CNBC failed -> Yahoo: ValueError(\"could not convert string to float: 'UNCH'\")"
+ ]
 }
