@@ -9,8 +9,8 @@
   "label": "דצמבר (עד כה)"
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
- "live_as_of": "2026-12-22T22:15:59Z",
- "generated_at": "2026-12-23T14:25:24Z",
+ "live_as_of": "2026-12-23T14:55:25Z",
+ "generated_at": "2026-12-23T14:55:30Z",
  "rows": [
   {
    "id": "NDX",
@@ -22,7 +22,7 @@
     -5.9789,
     27.532,
     0.4365,
-    -8.2562
+    -9.0974
    ],
    "bases": {
     "ytd": [
@@ -52,11 +52,11 @@
      30408.5
     ]
    ],
-   "ytd": 10.4875,
-   "month": 3.0758,
-   "live_px": 27897.9199,
-   "live_as_of": "2026-12-22T22:15:59Z",
-   "live_src": "Yahoo"
+   "ytd": 9.4744,
+   "month": 2.1307,
+   "live_px": 27642.118,
+   "live_as_of": "2026-12-23T14:55:25Z",
+   "live_src": "CNBC"
   },
   {
    "id": "SPX",
@@ -68,7 +68,7 @@
     -4.6305,
     14.8707,
     2.0292,
-    -3.9519
+    -4.1214
    ],
    "bases": {
     "ytd": [
@@ -98,11 +98,11 @@
      7651.54
     ]
    ],
-   "ytd": 7.3575,
-   "month": 0.0603,
-   "live_px": 7349.1602,
-   "live_as_of": "2026-12-22T21:36:55Z",
-   "live_src": "Yahoo"
+   "ytd": 7.1681,
+   "month": -0.1163,
+   "live_px": 7336.19,
+   "live_as_of": "2026-12-23T14:55:25Z",
+   "live_src": "CNBC"
   },
   {
    "id": "INDU",
@@ -114,7 +114,7 @@
     -3.5823,
     12.8992,
     -2.701,
-    -2.1731
+    -1.9036
    ],
    "bases": {
     "ytd": [
@@ -144,11 +144,11 @@
      50906.0508
     ]
    ],
-   "ytd": 3.613,
-   "month": -2.0146,
-   "live_px": 49799.8281,
-   "live_as_of": "2026-12-22T21:37:04Z",
-   "live_src": "Yahoo"
+   "ytd": 3.8985,
+   "month": -1.7447,
+   "live_px": 49937.02,
+   "live_as_of": "2026-12-23T14:55:25Z",
+   "live_src": "CNBC"
   },
   {
    "id": "RSP",
@@ -160,7 +160,7 @@
     0.1879,
     10.8639,
     -2.2325,
-    3.2545
+    3.4372
    ],
    "bases": {
     "ytd": [
@@ -190,11 +190,11 @@
      208.02
     ]
    ],
-   "ytd": 12.1267,
-   "month": -1.3367,
-   "live_px": 214.79,
-   "live_as_of": "2026-12-22T21:00:00Z",
-   "live_src": "Yahoo"
+   "ytd": 12.3251,
+   "month": -1.1621,
+   "live_px": 215.17,
+   "live_as_of": "2026-12-23T14:55:20Z",
+   "live_src": "CNBC"
   },
   {
    "id": "IWM",
@@ -206,7 +206,7 @@
     0.7475,
     21.1492,
     -7.5087,
-    -3.7065
+    -4.2247
    ],
    "bases": {
     "ytd": [
@@ -236,11 +236,11 @@
      277.89
     ]
    ],
-   "ytd": 8.7057,
-   "month": -2.1966,
-   "live_px": 267.59,
-   "live_as_of": "2026-12-22T21:00:00Z",
-   "live_src": "Yahoo"
+   "ytd": 8.1207,
+   "month": -2.723,
+   "live_px": 266.15,
+   "live_as_of": "2026-12-23T14:55:25Z",
+   "live_src": "CNBC"
   }
  ]
 }
