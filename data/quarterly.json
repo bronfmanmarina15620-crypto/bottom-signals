@@ -9,8 +9,8 @@
   "label": "דצמבר (עד כה)"
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
- "live_as_of": "2026-12-23T21:02:20Z",
- "generated_at": "2026-12-23T21:02:28Z",
+ "live_as_of": "2026-12-23T21:32:30Z",
+ "generated_at": "2026-12-23T21:32:40Z",
  "rows": [
   {
    "id": "NDX",
@@ -55,7 +55,7 @@
    "ytd": 10.3573,
    "month": 2.9544,
    "live_px": 27865.042,
-   "live_as_of": "2026-12-23T21:02:20Z",
+   "live_as_of": "2026-12-23T21:32:30Z",
    "live_src": "CNBC"
   },
   {
@@ -68,7 +68,7 @@
     -4.6305,
     14.8707,
     2.0292,
-    -3.5693
+    -3.5692
    ],
    "bases": {
     "ytd": [
@@ -98,10 +98,10 @@
      7651.54
     ]
    ],
-   "ytd": 7.7851,
-   "month": 0.4588,
-   "live_px": 7378.43,
-   "live_as_of": "2026-12-23T21:02:20Z",
+   "ytd": 7.7853,
+   "month": 0.459,
+   "live_px": 7378.44,
+   "live_as_of": "2026-12-23T21:31:24Z",
    "live_src": "CNBC"
   },
   {
@@ -114,7 +114,7 @@
     -3.5823,
     12.8992,
     -2.701,
-    -1.5715
+    -1.5707
    ],
    "bases": {
     "ytd": [
@@ -144,10 +144,10 @@
      50906.0508
     ]
    ],
-   "ytd": 4.2501,
-   "month": -1.4121,
-   "live_px": 50106.04,
-   "live_as_of": "2026-12-23T21:02:20Z",
+   "ytd": 4.251,
+   "month": -1.4113,
+   "live_px": 50106.46,
+   "live_as_of": "2026-12-23T21:20:01Z",
    "live_src": "CNBC"
   },
   {
@@ -193,7 +193,7 @@
    "ytd": 12.7897,
    "month": -0.7533,
    "live_px": 216.06,
-   "live_as_of": "2026-12-23T21:00:00Z",
+   "live_as_of": "2026-12-23T21:10:00Z",
    "live_src": "CNBC"
   },
   {
@@ -206,7 +206,7 @@
     0.7475,
     21.1492,
     -7.5087,
-    -3.9836
+    -4.0016
    ],
    "bases": {
     "ytd": [
@@ -236,10 +236,10 @@
      277.89
     ]
    ],
-   "ytd": 8.3929,
-   "month": -2.4781,
-   "live_px": 266.82,
-   "live_as_of": "2026-12-23T21:00:00Z",
+   "ytd": 8.3726,
+   "month": -2.4963,
+   "live_px": 266.77,
+   "live_as_of": "2026-12-23T21:10:00Z",
    "live_src": "CNBC"
   }
  ]
