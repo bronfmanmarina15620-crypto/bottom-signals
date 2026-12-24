@@ -10,7 +10,7 @@
  },
  "method": "completed quarters: close-to-close; ytd / current quarter / current month: base close -> live price (CNBC, Yahoo fallback); price only, not dividend-adjusted",
  "live_as_of": "2026-12-23T22:15:59Z",
- "generated_at": "2026-12-24T01:35:30Z",
+ "generated_at": "2026-12-24T02:54:04Z",
  "rows": [
   {
    "id": "NDX",
@@ -193,7 +193,7 @@
    "ytd": 12.7897,
    "month": -0.7533,
    "live_px": 216.06,
-   "live_as_of": "2026-12-22T21:00:00Z",
+   "live_as_of": "2026-12-23T21:00:00Z",
    "live_src": "CNBC"
   },
   {
@@ -239,7 +239,7 @@
    "ytd": 8.3726,
    "month": -2.4963,
    "live_px": 266.77,
-   "live_as_of": "2026-12-22T21:00:00Z",
+   "live_as_of": "2026-12-23T21:00:00Z",
    "live_src": "CNBC"
   }
  ]
